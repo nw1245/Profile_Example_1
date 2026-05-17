@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY TIME | Nehemiah</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gear-field" aria-hidden="true">
+    <span class="gear gear-large gear-a"></span>
+    <span class="gear gear-medium gear-b"></span>
+    <span class="gear gear-small gear-c"></span>
+    <span class="gear gear-large gear-d"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">MY TIME</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a aria-current="page" href="index.html">Home</a>
+      <a href="dragons.html">Dragons</a>
+      <a href="computer-science.html">Computer Science</a>
+      <a href="video-games.html">Video Games</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A steampunk cabinet of curiosities</p>
+        <h1>Hello and Welcome to MY TIME. With your host Nehemiah!!!</h1>
+      </div>
+      <div class="feature-media">
+        <video controls muted playsinline poster="" aria-label="Featured MY TIME video">
+          <source src="hero-media.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <section class="interest-paths" aria-label="Interest pages">
+      <a class="path-tile" href="dragons.html">
+        <span class="path-icon">D</span>
+        <h2>Dragons</h2>
+        <p>Mythic beasts, legends, treasure hoards, and fantasy worlds.</p>
+      </a>
+      <a class="path-tile" href="computer-science.html">
+        <span class="path-icon">CS</span>
+        <h2>Computer Science</h2>
+        <p>Code, logic, algorithms, web pages, and clever problem solving.</p>
+      </a>
+      <a class="path-tile" href="video-games.html">
+        <span class="path-icon">VG</span>
+        <h2>Video Games</h2>
+        <p>Levels, characters, quests, strategy, and interactive stories.</p>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <button class="contact-link" type="button" aria-expanded="false" aria-controls="contact-card">Contact Info</button>
+    <div class="contact-card" id="contact-card" hidden>
+      <p><strong>Name:</strong> Nehemiah Wheeler</p>
+      <p><strong>Phone:</strong> (XXX)XXX-XXXX</p>
+      <p><strong>Email:</strong> nehemiah1240@gmail.com</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
